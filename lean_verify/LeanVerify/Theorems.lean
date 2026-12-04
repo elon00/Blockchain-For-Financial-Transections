@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms blockchain_for_financial_transections_reentrancy_blocked
+#print axioms blockchain_for_financial_transections_underpaid_rejected
+#print axioms blockchain_for_financial_transections_zero_owner_rejected
+#print axioms blockchain_for_financial_transections_mint_preserves_cap
+#print axioms blockchain_for_financial_transections_mint_conserves_supply_diff
+end LeanVerify
